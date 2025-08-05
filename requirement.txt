@@ -1,0 +1,15 @@
+requirements.txt
+text
+tkinter
+Pillow           # For multimedia/image support
+cryptography     # For optional encryption
+pyjwt            # For token-based authentication
+sqlite3          # For message history (usually included in Python stdlib)
+emoji            # For emoji support
+Note:
+
+tkinter comes pre-installed with most Python distributions but is listed here for completeness.
+
+Some packages like sqlite3 are built-in; include them for clarity if you’re using a specific package manager or Docker.
+
+Install requirements using pip install -r requirements.txt.
